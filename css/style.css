@@ -1,0 +1,12 @@
+body{
+    background-color: #F7ECDE;
+    
+}
+*{
+    box-sizing: border-box;
+}
+.sites{
+    background-color: #f1cc9c4b;
+    padding: 10px;
+    border-radius: 20px;
+}

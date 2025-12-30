@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Saver</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1 class="  text-center mt-3 text-black " > SITE SAVER </h1>
+    <div class="container">
+        <div class="inputsDiv">
+            <label  for="SiteName" class="form-label text-black-50 ">Site Name</label>
+            <input  onchange="validationName()" onkeydown="validationName()" type="text" class="form-control " id="SiteName" placeholder="youtube" required>
+            <label for="SiteUrl" class="form-label mt-4 text-black-50 ">Site URL</label>
+            <div class="d-flex gap-3">
+                <input onchange="validationUrl()" onkeypress="validationUrl()"  type="text" class="form-control " id="SiteUrl" placeholder="youtube.com" required>
+            <button class="w-50 btn  btn-success rounded-2  fs-5  save "  > Save </button>
+            </div>
+        </div>
+        <div class="Nosites  mt-5 w-100 d-flex   justify-content-center align-items-center">
+            <h2 class=" text-body-tertiary text-center  " >Nothing Here Yet</h2>
+        </div>
+        <div class="sites mt-5 d-none " >
+            
+            
+        </div>
+    </div>
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
