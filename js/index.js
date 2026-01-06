@@ -84,6 +84,30 @@ function addSite(){
         classChange()
         }
 }
+
+
+function autoPlay(){
+
+    if(  JSON.parse(localStorage.getItem("sites")).length > 0 ){
+        sites = JSON.parse(localStorage.getItem("sites"))
+        classChange()
+        display()
+    }
+    
+}
+autoPlay()
+
+
+
+
+
+
+
+
+
+
+
+
 save.addEventListener("click" , addSite)
 
 function clear(){
@@ -105,6 +129,17 @@ function deleter (index){
 }
 
 
+
+
+
+
+
+
+
+
+
+
+
 function display(){
     var cartona = ""
     for(var i = 0 ; i < sites.length ; i++){
@@ -120,8 +155,13 @@ function display(){
 
 }
 function visit(index){
-    window.open(sites[index].url,"_blank")
+    window.open(`https://www.${sites[index].url}`,"_blank")
 }
+
+
+
+
+
 
 
 
